@@ -16,15 +16,20 @@ export const skills: SkillItem[] = [
   { name: 'HTML5', iconClass: 'devicon-html5-plain' },
   { name: 'CSS3', iconClass: 'devicon-css3-plain' },
   { name: 'Bootstrap', iconClass: 'devicon-bootstrap-plain' },
+  { name: 'Tailwind CSS', iconClass: 'devicon-tailwindcss-original' },
 
+  // Bases de datos, Cloud y Herramientas
+  { name: 'SQL Server', iconClass: 'devicon-microsoftsqlserver-plain' },
   { name: 'PostgreSQL', iconClass: 'devicon-postgresql-plain' },
+  { name: 'MySQL', iconClass: 'devicon-mysql-original' },
   { name: 'Redis', iconClass: 'devicon-redis-plain' },
   { name: 'Docker', iconClass: 'devicon-docker-plain' },
+  { name: 'AWS', iconClass: 'devicon-amazonwebservices-plain-wordmark' },
   { name: 'Firebase', iconClass: 'devicon-firebase-plain' },
   { name: 'Git', iconClass: 'devicon-git-plain' },
   { name: 'GitHub', iconClass: 'devicon-github-original' },
-  { name: 'VS Code', iconClass: 'devicon-vscode-plain' },
 
+  // Arquitectura, Testing y Buenas Prácticas
   { name: 'Clean Architecture' },
   { name: 'Estructuras de Datos y Algoritmos' },
   { name: 'Pruebas Unitarias (xUnit / Moq)' },
@@ -32,4 +37,6 @@ export const skills: SkillItem[] = [
   { name: 'Resolución de Problemas' },
   { name: 'Trabajo en Equipo' },
   { name: 'Aprendizaje Continuo' },
+  { name: 'Patrones de diseños' },
+  { name: 'Arquitecturas de Sofwtare' },
 ];
