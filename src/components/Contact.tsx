@@ -3,7 +3,7 @@ import { Mail, Github, Linkedin, Check, Copy, FileDown } from 'lucide-react';
 
 export function Contact() {
   const [copied, setCopied] = useState(false);
-  const email = 'francocoria@ejemplo.com';
+  const email = 'coria2k2@gmail.com';
 
   const handleCopy = () => {
     navigator.clipboard.writeText(email);
@@ -19,24 +19,24 @@ export function Contact() {
         {copied ? <Check size={14} /> : <Copy size={14} />}
       </button>
 
-      <a href="/cv.pdf" download="CV-Franco-Coria.pdf" className="btn-solid">
+      <a href="../public/CV-Coria-Franco.pdf" download="CV-Coria-Franco.pdf" className="btn-solid">
         <FileDown size={15} />
         <span>CV</span>
       </a>
 
       <a
-        href="https://github.com/"
+        href="https://github.com/coria2k2-alt"
         target="_blank"
         rel="noreferrer"
         className="btn-icon"
         title="GitHub"
         aria-label="GitHub"
       >
-        <Github size={17} />
+        <Github size={18} />
       </a>
 
       <a
-        href="https://linkedin.com/"
+        href="https://www.linkedin.com/in/franco-coria-49b153294/"
         target="_blank"
         rel="noreferrer"
         className="btn-icon"

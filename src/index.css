@@ -484,7 +484,9 @@ section {
 }
 
 .cert-link {
-  display: inline-block;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.3rem;
   margin-top: 0.35rem;
   font-size: 0.82rem;
   font-weight: 500;

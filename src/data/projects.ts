@@ -16,19 +16,9 @@ export const projects: Project[] = [
     description:
       'Sistema de subastas desarrollado con .NET, Entity Framework Core y control de concurrencia para pujas simultáneas, autenticación JWT y arquitectura limpia.',
     category: 'Backend / .NET',
-    tags: ['C#', '.NET', 'EF Core', 'SQL', 'JWT','Git'],
-    githubUrl: 'https://github.com/coria2k2-alt',
+    tags: ['C#', '.NET', 'EF Core', 'SQL Server','Git','JavaScript','Boostrap','HTML5'],
+    githubUrl: 'https://github.com/coria2k2-alt/SubastaYa',
     imageUrl: '/images/subastaYa.png',
-  },
-  {
-    title: 'GolAHora',
-    subtitle: 'Gestión de complejos deportivos y canchas',
-    description:
-      'Aplicación para administrar reservas, turnos y disponibilidad de canchas, modelada con requisitos, UML y backend en .NET con persistencia relacional.',
-    category: 'Full Stack',
-    tags: ['C#', '.NET', 'EF Core', 'JavaScript', 'Boostrap'],
-    githubUrl: 'https://github.com/coria2k2-alt',
-    imageUrl: '/images/golAhora.png',
   },
   {
     title: 'AsegurarAR',
@@ -41,13 +31,23 @@ export const projects: Project[] = [
     imageUrl: '/images/Asegurar.jpg',
   },
   {
+    title: 'GolAHora',
+    subtitle: 'Gestión de complejos deportivos y canchas',
+    description:
+      'Aplicación para administrar reservas, turnos y disponibilidad de canchas, modelada con requisitos, UML y backend en .NET con persistencia relacional.',
+    category: 'Full Stack',
+    tags: ['C#', '.NET', 'EF Core', 'JavaScript', 'Boostrap', 'SQL Server'],
+    githubUrl: 'https://github.com/coria2k2-alt/golAhora',
+    imageUrl: '/images/golAhora.png',
+  },
+  {
     title: 'Juego de Truco',
     subtitle: 'Truco Argentino en Python',
     description:
       'Proyecto final en Python y Pygame que impementa el Truco Argentino con lógica de envido, truco, flor, tantos y partida contra IA.',
     category: 'Full Stack',
     tags: ['Python', 'Pygame', 'Lógica de juego', 'Git'],
-    githubUrl: 'https://github.com/coria2k2-alt',
+    githubUrl: 'https://github.com/coria2k2-alt/Proyecto-Python-Juego-Truco',
     imageUrl: '/images/python.png',
   },
   {
@@ -56,7 +56,7 @@ export const projects: Project[] = [
     description:
       'Interfaz web para restaurante con catálogo de platos, filtros y carrito persistente en el navegador.',
     category: 'Node.js',
-    tags: ['JavaScript', 'HTML5', 'CSS3', 'LocalStorage'],
+    tags: ['JavaScript', 'HTML5', 'CSS3', 'LocalStorage','Vercel'],
     githubUrl: 'https://github.com/coria2k2-alt/tu-repo-restaurante',
     demoUrl: 'https://pagina-de-comida-eta.vercel.app',
     imageUrl: '/images/restaurante.png',

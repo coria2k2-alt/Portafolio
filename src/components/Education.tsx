@@ -1,3 +1,4 @@
+import { ExternalLink } from 'lucide-react';
 import { certifications } from '../data/certifications';
 
 export function Education() {
@@ -15,10 +16,11 @@ export function Education() {
                 <a
                   href={cert.credentialUrl}
                   target="_blank"
-                  rel="noreferrer"
+                  rel="noopener noreferrer"
                   className="cert-link"
                 >
-                  Ver el certificado
+                  <span>Ver el certificado</span>
+                  <ExternalLink size={13} />
                 </a>
               )}
             </div>

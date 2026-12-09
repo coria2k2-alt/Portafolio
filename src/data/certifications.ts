@@ -12,15 +12,21 @@ export const certifications: Certification[] = [
     date: 'En curso · 2026',
   },
   {
-    title: 'Desarrollo Full Stack con React & Node.js',
+    title: 'Desarrollo Back-End Node.js',
     issuer: 'Programa de Especialización Web',
     date: '2026',
-    credentialUrl: 'https://github.com/',
+    credentialUrl: '/certificados/Back-End-Node_JS-Certificacin.pdf',
   },
   {
     title: 'Desarrollo Web Front-End (HTML5, CSS3 & JavaScript)',
     issuer: 'Formación Web',
-    date: '2026',
-    credentialUrl: 'https://github.com/',
+    date: '2025',
+    credentialUrl: '/certificados/frontend-html-css-js.pdf',
+  },
+  {
+    title: 'Programación en Python',
+    issuer: 'Formación en Programación',
+    date: '2025',
+    credentialUrl: '/certificados/Python-certificacion.pdf',
   },
 ];

@@ -6,10 +6,10 @@ export function Footer() {
       <span>© {new Date().getFullYear()} Franco Coria · React &amp; TypeScript</span>
 
       <div className="footer-right">
-        <a href="https://github.com/" target="_blank" rel="noreferrer" aria-label="GitHub">
+        <a href="https://github.com/coria2k2-alt" target="_blank" rel="noreferrer" aria-label="GitHub">
           <Github size={16} />
         </a>
-        <a href="https://linkedin.com/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+        <a href="https://www.linkedin.com/in/franco-coria-49b153294/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
           <Linkedin size={16} />
         </a>
         <a href="#inicio" className="back-to-top" aria-label="Volver arriba">
